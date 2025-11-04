@@ -1,0 +1,17 @@
+node_modules/
+bun.lockb
+dist/
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+notifications.log
+coverage/
+*.log
+*.sqlite
+
+# Docker local data
+docker-data/
+
